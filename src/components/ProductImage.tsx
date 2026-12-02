@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Package } from 'lucide-react';
 import { ProductImageConfig } from '../types/store';
+import { resolveAssetUrl } from '../utils/assetUrl';
 
 interface ProductImageProps {
   image: ProductImageConfig;
@@ -37,7 +38,7 @@ export function ProductImage({
       className={`relative overflow-hidden bg-white flex items-center justify-center ${paddingClass} ${className}`}
     >
       <img
-        src={image.src}
+        src={resolveAssetUrl(image.src)}
         alt={image.alt}
         referrerPolicy="no-referrer"
         loading="lazy"
