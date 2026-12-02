@@ -1,3 +1,4 @@
+import { resolveAssetUrl } from './assetUrl';
 import {
   CartItem,
   CartSummary,
@@ -12,10 +13,12 @@ export const STORE_NAME = 'معرض قدم السعد';
 export const STORE_SHORT_NAME = 'قدم السعد';
 export const STORE_TAGLINE = 'لمسة السعد في كل بيت';
 export const STORE_AUDIENCE_SLOGAN = 'لكل عروسة وست بيت';
-export const STORE_LOGO_SRC =
-  '/assets/aistudio/777260648_122118018213390883_1080704708304384421_n_06bc2ccb.jpg';
-export const STORE_BANNER_SRC =
-  '/assets/aistudio/780501143_122118191229390883_1094485105687436603_n_f2d2369a.jpg';
+export const STORE_LOGO_SRC = resolveAssetUrl(
+  '/assets/aistudio/777260648_122118018213390883_1080704708304384421_n_06bc2ccb.jpg'
+);
+export const STORE_BANNER_SRC = resolveAssetUrl(
+  '/assets/aistudio/780501143_122118191229390883_1094485105687436603_n_f2d2369a.jpg'
+);
 export const STORE_LOCATION = 'تلا، المنوفية';
 export const STORE_ADDRESS = 'تلا - طريق تلا طنوب - بجوار مدرسة الثانوي بنات';
 export const STORE_WHATSAPP_DISPLAY = '01011145124';
