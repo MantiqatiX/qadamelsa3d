@@ -7,6 +7,7 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/qadamelsa3d/',
     plugins: [
       react(),
       tailwindcss(),
@@ -20,7 +21,7 @@ export default defineConfig(() => {
           'pwa-maskable-512x512.png',
         ],
         manifest: {
-          id: '/',
+          id: '/qadamelsa3d/',
           name: 'معرض قدم السعد — لمسة السعد في كل بيت',
           short_name: 'قدم السعد',
           description:
@@ -30,8 +31,8 @@ export default defineConfig(() => {
           display: 'standalone',
           dir: 'rtl',
           lang: 'ar',
-          start_url: '/',
-          scope: '/',
+          start_url: '/qadamelsa3d/',
+          scope: '/qadamelsa3d/',
           icons: [
             {
               src: '/pwa-192x192.png',
