@@ -58,10 +58,10 @@ export default defineConfig(() => {
           globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2}'],
           runtimeCaching: [
             {
-              urlPattern: /\/assets\/products\/.*\.webp$/i,
+              urlPattern: /\/(?:assets|src\/assets)\/.*\.(?:webp|jpe?g|png)(?:\?.*)?$/i,
               handler: 'NetworkFirst',
               options: {
-                cacheName: 'product-images-cache-v3',
+                cacheName: 'storefront-images-cache-v3',
                 expiration: {
                   maxEntries: 200,
                   maxAgeSeconds: 60 * 60 * 24 * 30,
