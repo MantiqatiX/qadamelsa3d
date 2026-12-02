@@ -6,13 +6,13 @@ export function resolveAssetUrl(src: string): string {
   if (!src) return src;
 
   // Leave fully-qualified, protocol-relative, and inline data/blob URLs untouched.
-  if (/^(?:[a-z][a-z\\d+.-]*:|\\/\\/)/i.test(src)) {
+  if (/^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(src)) {
     return src;
   }
 
   const base = import.meta.env.BASE_URL || '/';
-  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
-  const cleanPath = src.replace(/^\\/+/, '');
+  const normalizedBase = base.endsWith('/') ? base : base + '/';
+  const cleanPath = src.replace(/^\/+/, '');
   const separator = cleanPath.includes('?') ? '&' : '?';
-  return `${normalizedBase}${cleanPath}${separator}asset-version=3`;
+  return normalizedBase + cleanPath + separator + 'asset-version=3';
 }
