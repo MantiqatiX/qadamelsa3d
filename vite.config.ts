@@ -59,9 +59,9 @@ export default defineConfig(() => {
           runtimeCaching: [
             {
               urlPattern: /\/assets\/products\/.*\.webp$/i,
-              handler: 'CacheFirst',
+              handler: 'NetworkFirst',
               options: {
-                cacheName: 'product-images-cache',
+                cacheName: 'product-images-cache-v3',
                 expiration: {
                   maxEntries: 200,
                   maxAgeSeconds: 60 * 60 * 24 * 30,
